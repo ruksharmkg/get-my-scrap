@@ -1,0 +1,1 @@
+{"description":"Get My Scrap — doorstep scrap pickup app (standalone client-side build)","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"get-my-scrap","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
